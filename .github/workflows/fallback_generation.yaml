@@ -19,6 +19,7 @@ on:
       - "tools/**"
       - "protoc-gen-java-snowpea/**"
       - "pom.xml"
+      - "google-cloudevent-types/pom.xml"
       - ".github/workflows/test_generation.yaml"
 
 jobs:
