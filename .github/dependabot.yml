@@ -22,8 +22,42 @@ updates:
       - "/protoc-gen-java-snowpea"
     schedule:
       interval: "monthly"
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      protobuf-non-major:
+        applies-to: version-updates
+        patterns:
+          - "com.google.protobuf:*"
+          - "com.google.api.grpc:proto-google-common-protos"
+          - "com.google.truth:truth"
+        update-types:
+          - "minor"
+          - "patch"
+      java-non-major:
+        applies-to: version-updates
+        patterns:
+          - "*"
+        exclude-patterns:
+          - "com.google.protobuf:*"
+          - "com.google.api.grpc:proto-google-common-protos"
+          - "com.google.truth:truth"
+        update-types:
+          - "minor"
+          - "patch"
+      java-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+
   - package-ecosystem: "github-actions"
     directories:
       - "/"
     schedule:
-      interval: "quarterly"
+      interval: "monthly"
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
