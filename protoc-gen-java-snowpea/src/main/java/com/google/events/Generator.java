@@ -106,6 +106,7 @@ public class Generator {
     // Get template variable values
     String packageName = getPackageName(dataField).get(0);
     String className = getPackageName(dataField).get(1);
+    String packagePath = packageName.replaceFirst("^com\\.", "").replace('.', '/');
     List<String> optList = Arrays.asList(opts.split("\\s*,\\s*"));
     Boolean skipStrict =
         optList.stream().filter(opt -> opt.contains(className)).collect(Collectors.toList()).size()
@@ -114,6 +115,7 @@ public class Generator {
     // Add variables to template
     VelocityContext context = new VelocityContext();
     context.put("packageName", packageName);
+    context.put("packagePath", packagePath);
     context.put("className", className);
     context.put("year", Year.now().getValue());
     context.put("skip", optList.contains(className));
