@@ -1,5 +1,5 @@
 /*
- * Copyright 2025 Google LLC
+ * Copyright 2026 Google LLC
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -229,16 +229,11 @@ public interface TriggerOrBuilder
    * <pre>
    * Optional. The IAM service account email associated with the trigger. The
    * service account represents the identity of the trigger.
-   * The principal who calls this API must have the `iam.serviceAccounts.actAs`
-   * permission in the service account. See
-   * https://cloud.google.com/iam/docs/understanding-service-accounts?hl=en#sa_common
-   * for more information.
-   * For Cloud Run destinations, this service account is used to generate
-   * identity tokens when invoking the service. See
-   * https://cloud.google.com/run/docs/triggering/pubsub-push#create-service-account
-   * for information on how to invoke authenticated Cloud Run services.
-   * To create Audit Log triggers, the service account should also
-   * have the `roles/eventarc.eventReceiver` IAM role.
+   * The `iam.serviceAccounts.actAs` permission must be granted on the service
+   * account to allow a principal to impersonate the service account. For more
+   * information, see the
+   * [Roles and permissions](/eventarc/docs/all-roles-permissions) page specific
+   * to the trigger destination.
    * </pre>
    *
    * <code>string service_account = 9;</code>
@@ -253,16 +248,11 @@ public interface TriggerOrBuilder
    * <pre>
    * Optional. The IAM service account email associated with the trigger. The
    * service account represents the identity of the trigger.
-   * The principal who calls this API must have the `iam.serviceAccounts.actAs`
-   * permission in the service account. See
-   * https://cloud.google.com/iam/docs/understanding-service-accounts?hl=en#sa_common
-   * for more information.
-   * For Cloud Run destinations, this service account is used to generate
-   * identity tokens when invoking the service. See
-   * https://cloud.google.com/run/docs/triggering/pubsub-push#create-service-account
-   * for information on how to invoke authenticated Cloud Run services.
-   * To create Audit Log triggers, the service account should also
-   * have the `roles/eventarc.eventReceiver` IAM role.
+   * The `iam.serviceAccounts.actAs` permission must be granted on the service
+   * account to allow a principal to impersonate the service account. For more
+   * information, see the
+   * [Roles and permissions](/eventarc/docs/all-roles-permissions) page specific
+   * to the trigger destination.
    * </pre>
    *
    * <code>string service_account = 9;</code>
@@ -551,6 +541,63 @@ public interface TriggerOrBuilder
    * @return The bytes for eventDataContentType.
    */
   com.google.protobuf.ByteString getEventDataContentTypeBytes();
+
+  /**
+   *
+   *
+   * <pre>
+   * Output only. Whether or not this Trigger satisfies the requirements of
+   * physical zone separation
+   * </pre>
+   *
+   * <code>bool satisfies_pzs = 19;</code>
+   *
+   * @return The satisfiesPzs.
+   */
+  boolean getSatisfiesPzs();
+
+  /**
+   *
+   *
+   * <pre>
+   * Optional. The retry policy to use in the Trigger.
+   * If unset, event delivery will be retried for up to 24 hours by default:
+   * https://cloud.google.com/eventarc/docs/retry-events
+   * </pre>
+   *
+   * <code>.google.events.cloud.eventarc.v1.Trigger.RetryPolicy retry_policy = 20;</code>
+   *
+   * @return Whether the retryPolicy field is set.
+   */
+  boolean hasRetryPolicy();
+
+  /**
+   *
+   *
+   * <pre>
+   * Optional. The retry policy to use in the Trigger.
+   * If unset, event delivery will be retried for up to 24 hours by default:
+   * https://cloud.google.com/eventarc/docs/retry-events
+   * </pre>
+   *
+   * <code>.google.events.cloud.eventarc.v1.Trigger.RetryPolicy retry_policy = 20;</code>
+   *
+   * @return The retryPolicy.
+   */
+  com.google.events.cloud.eventarc.v1.Trigger.RetryPolicy getRetryPolicy();
+
+  /**
+   *
+   *
+   * <pre>
+   * Optional. The retry policy to use in the Trigger.
+   * If unset, event delivery will be retried for up to 24 hours by default:
+   * https://cloud.google.com/eventarc/docs/retry-events
+   * </pre>
+   *
+   * <code>.google.events.cloud.eventarc.v1.Trigger.RetryPolicy retry_policy = 20;</code>
+   */
+  com.google.events.cloud.eventarc.v1.Trigger.RetryPolicyOrBuilder getRetryPolicyOrBuilder();
 
   /**
    *
