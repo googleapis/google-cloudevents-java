@@ -1,5 +1,5 @@
 /*
- * Copyright 2025 Google LLC
+ * Copyright 2026 Google LLC
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -323,7 +323,7 @@ public interface AppConnectionOrBuilder
    *
    * <pre>
    * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-   * authorised to be associated with this AppConnection.
+   * authorized to be associated with this AppConnection.
    * </pre>
    *
    * <code>repeated string connectors = 9;</code>
@@ -337,7 +337,7 @@ public interface AppConnectionOrBuilder
    *
    * <pre>
    * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-   * authorised to be associated with this AppConnection.
+   * authorized to be associated with this AppConnection.
    * </pre>
    *
    * <code>repeated string connectors = 9;</code>
@@ -351,7 +351,7 @@ public interface AppConnectionOrBuilder
    *
    * <pre>
    * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-   * authorised to be associated with this AppConnection.
+   * authorized to be associated with this AppConnection.
    * </pre>
    *
    * <code>repeated string connectors = 9;</code>
@@ -366,7 +366,7 @@ public interface AppConnectionOrBuilder
    *
    * <pre>
    * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-   * authorised to be associated with this AppConnection.
+   * authorized to be associated with this AppConnection.
    * </pre>
    *
    * <code>repeated string connectors = 9;</code>
@@ -442,4 +442,56 @@ public interface AppConnectionOrBuilder
    */
   com.google.events.cloud.beyondcorp.appconnections.v1.AppConnection.GatewayOrBuilder
       getGatewayOrBuilder();
+
+  /**
+   *
+   *
+   * <pre>
+   * Output only. Reserved for future use.
+   * </pre>
+   *
+   * <code>optional bool satisfies_pzs = 12;</code>
+   *
+   * @return Whether the satisfiesPzs field is set.
+   */
+  boolean hasSatisfiesPzs();
+
+  /**
+   *
+   *
+   * <pre>
+   * Output only. Reserved for future use.
+   * </pre>
+   *
+   * <code>optional bool satisfies_pzs = 12;</code>
+   *
+   * @return The satisfiesPzs.
+   */
+  boolean getSatisfiesPzs();
+
+  /**
+   *
+   *
+   * <pre>
+   * Output only. Reserved for future use.
+   * </pre>
+   *
+   * <code>optional bool satisfies_pzi = 13;</code>
+   *
+   * @return Whether the satisfiesPzi field is set.
+   */
+  boolean hasSatisfiesPzi();
+
+  /**
+   *
+   *
+   * <pre>
+   * Output only. Reserved for future use.
+   * </pre>
+   *
+   * <code>optional bool satisfies_pzi = 13;</code>
+   *
+   * @return The satisfiesPzi.
+   */
+  boolean getSatisfiesPzi();
 }

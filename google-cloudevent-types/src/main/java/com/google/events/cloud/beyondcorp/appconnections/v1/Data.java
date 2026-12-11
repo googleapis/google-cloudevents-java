@@ -1,5 +1,5 @@
 /*
- * Copyright 2025 Google LLC
+ * Copyright 2026 Google LLC
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -59,7 +59,7 @@ public final class Data {
       "\n;google/events/cloud/beyondcorp/appconn"
           + "ections/v1/data.proto\0220google.events.clo"
           + "ud.beyondcorp.appconnections.v1\032\037google/"
-          + "protobuf/timestamp.proto\"\335\010\n\rAppConnecti"
+          + "protobuf/timestamp.proto\"\271\t\n\rAppConnecti"
           + "on\022\014\n\004name\030\001 \001(\t\022/\n\013create_time\030\002 \001(\0132\032."
           + "google.protobuf.Timestamp\022/\n\013update_time"
           + "\030\003 \001(\0132\032.google.protobuf.Timestamp\022[\n\006la"
@@ -75,28 +75,30 @@ public final class Data {
           + "oogle.events.cloud.beyondcorp.appconnect"
           + "ions.v1.AppConnection.State\022X\n\007gateway\030\013"
           + " \001(\0132G.google.events.cloud.beyondcorp.ap"
-          + "pconnections.v1.AppConnection.Gateway\0321\n"
-          + "\023ApplicationEndpoint\022\014\n\004host\030\001 \001(\t\022\014\n\004po"
-          + "rt\030\002 \001(\005\032\340\001\n\007Gateway\022Z\n\004type\030\002 \001(\0162L.goo"
-          + "gle.events.cloud.beyondcorp.appconnectio"
-          + "ns.v1.AppConnection.Gateway.Type\022\013\n\003uri\030"
-          + "\003 \001(\t\022\024\n\014ingress_port\030\004 \001(\005\022\023\n\013app_gatew"
-          + "ay\030\005 \001(\t\022\r\n\005l7psc\030\006 \001(\t\"2\n\004Type\022\024\n\020TYPE_"
-          + "UNSPECIFIED\020\000\022\024\n\020GCP_REGIONAL_MIG\020\001\032-\n\013L"
-          + "abelsEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\002"
-          + "8\001\"+\n\004Type\022\024\n\020TYPE_UNSPECIFIED\020\000\022\r\n\tTCP_"
-          + "PROXY\020\001\"_\n\005State\022\025\n\021STATE_UNSPECIFIED\020\000\022"
-          + "\014\n\010CREATING\020\001\022\013\n\007CREATED\020\002\022\014\n\010UPDATING\020\003"
-          + "\022\014\n\010DELETING\020\004\022\010\n\004DOWN\020\005\"{\n\026AppConnectio"
-          + "nEventData\022U\n\007payload\030\001 \001(\0132?.google.eve"
-          + "nts.cloud.beyondcorp.appconnections.v1.A"
-          + "ppConnectionH\000\210\001\001B\n\n\010_payloadB\337\001\n4com.go"
-          + "ogle.events.cloud.beyondcorp.appconnecti"
-          + "ons.v1P\001\252\0029Google.Events.Protobuf.Cloud."
-          + "BeyondCorp.AppConnections.V1\312\0020Google\\Ev"
-          + "ents\\Cloud\\BeyondCorp\\AppConnections\\V1\352"
-          + "\0025Google::Events::Cloud::BeyondCorp::App"
-          + "Connections::V1b\006proto3"
+          + "pconnections.v1.AppConnection.Gateway\022\032\n"
+          + "\rsatisfies_pzs\030\014 \001(\010H\000\210\001\001\022\032\n\rsatisfies_p"
+          + "zi\030\r \001(\010H\001\210\001\001\0321\n\023ApplicationEndpoint\022\014\n\004"
+          + "host\030\001 \001(\t\022\014\n\004port\030\002 \001(\005\032\340\001\n\007Gateway\022Z\n\004"
+          + "type\030\002 \001(\0162L.google.events.cloud.beyondc"
+          + "orp.appconnections.v1.AppConnection.Gate"
+          + "way.Type\022\013\n\003uri\030\003 \001(\t\022\024\n\014ingress_port\030\004 "
+          + "\001(\005\022\023\n\013app_gateway\030\005 \001(\t\022\r\n\005l7psc\030\006 \001(\t\""
+          + "2\n\004Type\022\024\n\020TYPE_UNSPECIFIED\020\000\022\024\n\020GCP_REG"
+          + "IONAL_MIG\020\001\032-\n\013LabelsEntry\022\013\n\003key\030\001 \001(\t\022"
+          + "\r\n\005value\030\002 \001(\t:\0028\001\"+\n\004Type\022\024\n\020TYPE_UNSPE"
+          + "CIFIED\020\000\022\r\n\tTCP_PROXY\020\001\"_\n\005State\022\025\n\021STAT"
+          + "E_UNSPECIFIED\020\000\022\014\n\010CREATING\020\001\022\013\n\007CREATED"
+          + "\020\002\022\014\n\010UPDATING\020\003\022\014\n\010DELETING\020\004\022\010\n\004DOWN\020\005"
+          + "B\020\n\016_satisfies_pzsB\020\n\016_satisfies_pzi\"{\n\026"
+          + "AppConnectionEventData\022U\n\007payload\030\001 \001(\0132"
+          + "?.google.events.cloud.beyondcorp.appconn"
+          + "ections.v1.AppConnectionH\000\210\001\001B\n\n\010_payloa"
+          + "dB\337\001\n4com.google.events.cloud.beyondcorp"
+          + ".appconnections.v1P\001\252\0029Google.Events.Pro"
+          + "tobuf.Cloud.BeyondCorp.AppConnections.V1"
+          + "\312\0020Google\\Events\\Cloud\\BeyondCorp\\AppCon"
+          + "nections\\V1\352\0025Google::Events::Cloud::Bey"
+          + "ondCorp::AppConnections::V1b\006proto3"
     };
     descriptor =
         com.google.protobuf.Descriptors.FileDescriptor.internalBuildGeneratedFileFrom(
@@ -121,6 +123,10 @@ public final class Data {
               "Connectors",
               "State",
               "Gateway",
+              "SatisfiesPzs",
+              "SatisfiesPzi",
+              "SatisfiesPzs",
+              "SatisfiesPzi",
             });
     internal_static_google_events_cloud_beyondcorp_appconnections_v1_AppConnection_ApplicationEndpoint_descriptor =
         internal_static_google_events_cloud_beyondcorp_appconnections_v1_AppConnection_descriptor

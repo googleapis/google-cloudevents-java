@@ -1,5 +1,5 @@
 /*
- * Copyright 2025 Google LLC
+ * Copyright 2026 Google LLC
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -32,13 +32,141 @@ public final class Data {
   static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_google_events_cloud_eventarc_v1_Channel_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Channel_LabelsEntry_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Channel_LabelsEntry_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
       internal_static_google_events_cloud_eventarc_v1_ChannelConnection_descriptor;
   static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_google_events_cloud_eventarc_v1_ChannelConnection_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_ChannelConnection_LabelsEntry_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_ChannelConnection_LabelsEntry_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Enrollment_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Enrollment_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Enrollment_LabelsEntry_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Enrollment_LabelsEntry_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Enrollment_AnnotationsEntry_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Enrollment_AnnotationsEntry_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_LoggingConfig_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_LoggingConfig_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_ProjectSubscriptions_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_ProjectSubscriptions_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_OrganizationSubscription_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_OrganizationSubscription_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_LabelsEntry_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_LabelsEntry_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_AnnotationsEntry_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_AnnotationsEntry_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_NetworkConfig_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_NetworkConfig_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_MessageBus_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_MessageBus_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_MessageBus_LabelsEntry_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_MessageBus_LabelsEntry_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_MessageBus_AnnotationsEntry_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_MessageBus_AnnotationsEntry_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_JsonFormat_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_JsonFormat_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_ProtobufFormat_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_ProtobufFormat_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_AvroFormat_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_AvroFormat_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_NetworkConfig_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_NetworkConfig_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_HttpEndpoint_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_HttpEndpoint_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_OidcToken_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_OidcToken_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_OAuthToken_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_OAuthToken_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Mediation_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Mediation_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Mediation_Transformation_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_Mediation_Transformation_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_RetryPolicy_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_RetryPolicy_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_LabelsEntry_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_LabelsEntry_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_AnnotationsEntry_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Pipeline_AnnotationsEntry_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
       internal_static_google_events_cloud_eventarc_v1_Trigger_descriptor;
   static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_google_events_cloud_eventarc_v1_Trigger_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_Trigger_RetryPolicy_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_Trigger_RetryPolicy_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
       internal_static_google_events_cloud_eventarc_v1_Trigger_LabelsEntry_descriptor;
   static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -76,6 +204,10 @@ public final class Data {
   static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_google_events_cloud_eventarc_v1_Pubsub_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_HttpEndpoint_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_HttpEndpoint_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
       internal_static_google_events_cloud_eventarc_v1_TriggerEventData_descriptor;
   static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_google_events_cloud_eventarc_v1_TriggerEventData_fieldAccessorTable;
@@ -87,6 +219,22 @@ public final class Data {
       internal_static_google_events_cloud_eventarc_v1_ChannelConnectionEventData_descriptor;
   static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_google_events_cloud_eventarc_v1_ChannelConnectionEventData_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_MessageBusEventData_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_MessageBusEventData_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_EnrollmentEventData_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_EnrollmentEventData_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_PipelineEventData_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_PipelineEventData_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+      internal_static_google_events_cloud_eventarc_v1_GoogleApiSourceEventData_descriptor;
+  static final com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_google_events_cloud_eventarc_v1_GoogleApiSourceEventData_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor getDescriptor() {
     return descriptor;
@@ -97,71 +245,216 @@ public final class Data {
   static {
     java.lang.String[] descriptorData = {
       "\n*google/events/cloud/eventarc/v1/data.p"
-          + "roto\022\037google.events.cloud.eventarc.v1\032\037g"
-          + "oogle/protobuf/timestamp.proto\032\025google/r"
-          + "pc/code.proto\"\366\002\n\007Channel\022\014\n\004name\030\001 \001(\t\022"
-          + "\013\n\003uid\030\002 \001(\t\022/\n\013create_time\030\005 \001(\0132\032.goog"
-          + "le.protobuf.Timestamp\022/\n\013update_time\030\006 \001"
-          + "(\0132\032.google.protobuf.Timestamp\022\020\n\010provid"
-          + "er\030\007 \001(\t\022\026\n\014pubsub_topic\030\010 \001(\tH\000\022=\n\005stat"
-          + "e\030\t \001(\0162..google.events.cloud.eventarc.v"
-          + "1.Channel.State\022\030\n\020activation_token\030\n \001("
-          + "\t\022\027\n\017crypto_key_name\030\013 \001(\t\"E\n\005State\022\025\n\021S"
-          + "TATE_UNSPECIFIED\020\000\022\013\n\007PENDING\020\001\022\n\n\006ACTIV"
-          + "E\020\002\022\014\n\010INACTIVE\020\003B\013\n\ttransport\"\241\001\n\021Chann"
-          + "elConnection\022\014\n\004name\030\001 \001(\t\022\013\n\003uid\030\002 \001(\t\022"
-          + "\017\n\007channel\030\005 \001(\t\022/\n\013create_time\030\006 \001(\0132\032."
-          + "google.protobuf.Timestamp\022/\n\013update_time"
-          + "\030\007 \001(\0132\032.google.protobuf.Timestamp\"\315\005\n\007T"
-          + "rigger\022\014\n\004name\030\001 \001(\t\022\013\n\003uid\030\002 \001(\t\022/\n\013cre"
-          + "ate_time\030\005 \001(\0132\032.google.protobuf.Timesta"
-          + "mp\022/\n\013update_time\030\006 \001(\0132\032.google.protobu"
-          + "f.Timestamp\022C\n\revent_filters\030\010 \003(\0132,.goo"
-          + "gle.events.cloud.eventarc.v1.EventFilter"
-          + "\022\027\n\017service_account\030\t \001(\t\022A\n\013destination"
-          + "\030\n \001(\0132,.google.events.cloud.eventarc.v1"
-          + ".Destination\022=\n\ttransport\030\013 \001(\0132*.google"
-          + ".events.cloud.eventarc.v1.Transport\022D\n\006l"
-          + "abels\030\014 \003(\01324.google.events.cloud.eventa"
-          + "rc.v1.Trigger.LabelsEntry\022\017\n\007channel\030\r \001"
-          + "(\t\022L\n\nconditions\030\017 \003(\01328.google.events.c"
-          + "loud.eventarc.v1.Trigger.ConditionsEntry"
-          + "\022\037\n\027event_data_content_type\030\020 \001(\t\022\014\n\004eta"
-          + "g\030c \001(\t\032-\n\013LabelsEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005v"
-          + "alue\030\002 \001(\t:\0028\001\032b\n\017ConditionsEntry\022\013\n\003key"
-          + "\030\001 \001(\t\022>\n\005value\030\002 \001(\0132/.google.events.cl"
-          + "oud.eventarc.v1.StateCondition:\0028\001\"A\n\013Ev"
-          + "entFilter\022\021\n\tattribute\030\001 \001(\t\022\r\n\005value\030\002 "
-          + "\001(\t\022\020\n\010operator\030\003 \001(\t\"A\n\016StateCondition\022"
-          + "\036\n\004code\030\001 \001(\0162\020.google.rpc.Code\022\017\n\007messa"
-          + "ge\030\002 \001(\t\"\276\001\n\013Destination\022>\n\tcloud_run\030\001 "
-          + "\001(\0132).google.events.cloud.eventarc.v1.Cl"
-          + "oudRunH\000\022\030\n\016cloud_function\030\002 \001(\tH\000\0223\n\003gk"
-          + "e\030\003 \001(\0132$.google.events.cloud.eventarc.v"
-          + "1.GKEH\000\022\022\n\010workflow\030\004 \001(\tH\000B\014\n\ndescripto"
-          + "r\"V\n\tTransport\0229\n\006pubsub\030\001 \001(\0132\'.google."
-          + "events.cloud.eventarc.v1.PubsubH\000B\016\n\014int"
-          + "ermediary\"9\n\010CloudRun\022\017\n\007service\030\001 \001(\t\022\014"
-          + "\n\004path\030\002 \001(\t\022\016\n\006region\030\003 \001(\t\"Z\n\003GKE\022\017\n\007c"
-          + "luster\030\001 \001(\t\022\020\n\010location\030\002 \001(\t\022\021\n\tnamesp"
-          + "ace\030\003 \001(\t\022\017\n\007service\030\004 \001(\t\022\014\n\004path\030\005 \001(\t"
-          + "\"-\n\006Pubsub\022\r\n\005topic\030\001 \001(\t\022\024\n\014subscriptio"
-          + "n\030\002 \001(\t\"M\n\020TriggerEventData\0229\n\007payload\030\001"
-          + " \001(\0132(.google.events.cloud.eventarc.v1.T"
-          + "rigger\"M\n\020ChannelEventData\0229\n\007payload\030\001 "
-          + "\001(\0132(.google.events.cloud.eventarc.v1.Ch"
-          + "annel\"a\n\032ChannelConnectionEventData\022C\n\007p"
-          + "ayload\030\001 \001(\01322.google.events.cloud.event"
-          + "arc.v1.ChannelConnectionB\232\001\n#com.google."
-          + "events.cloud.eventarc.v1P\001\252\002(Google.Even"
-          + "ts.Protobuf.Cloud.Eventarc.V1\312\002\037Google\\E"
-          + "vents\\Cloud\\Eventarc\\V1\352\002#Google::Events"
-          + "::Cloud::Eventarc::V1b\006proto3"
+          + "roto\022\037google.events.cloud.eventarc.v1\032\036g"
+          + "oogle/protobuf/duration.proto\032\037google/pr"
+          + "otobuf/timestamp.proto\032\025google/rpc/code."
+          + "proto\"\202\004\n\007Channel\022\014\n\004name\030\001 \001(\t\022\013\n\003uid\030\002"
+          + " \001(\t\022/\n\013create_time\030\005 \001(\0132\032.google.proto"
+          + "buf.Timestamp\022/\n\013update_time\030\006 \001(\0132\032.goo"
+          + "gle.protobuf.Timestamp\022\020\n\010provider\030\007 \001(\t"
+          + "\022\026\n\014pubsub_topic\030\010 \001(\tH\000\022=\n\005state\030\t \001(\0162"
+          + "..google.events.cloud.eventarc.v1.Channe"
+          + "l.State\022\030\n\020activation_token\030\n \001(\t\022\027\n\017cry"
+          + "pto_key_name\030\013 \001(\t\022\025\n\rsatisfies_pzs\030\014 \001("
+          + "\010\022D\n\006labels\030\r \003(\01324.google.events.cloud."
+          + "eventarc.v1.Channel.LabelsEntry\032-\n\013Label"
+          + "sEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001\"E"
+          + "\n\005State\022\025\n\021STATE_UNSPECIFIED\020\000\022\013\n\007PENDIN"
+          + "G\020\001\022\n\n\006ACTIVE\020\002\022\014\n\010INACTIVE\020\003B\013\n\ttranspo"
+          + "rt\"\240\002\n\021ChannelConnection\022\014\n\004name\030\001 \001(\t\022\013"
+          + "\n\003uid\030\002 \001(\t\022\017\n\007channel\030\005 \001(\t\022/\n\013create_t"
+          + "ime\030\006 \001(\0132\032.google.protobuf.Timestamp\022/\n"
+          + "\013update_time\030\007 \001(\0132\032.google.protobuf.Tim"
+          + "estamp\022N\n\006labels\030\t \003(\0132>.google.events.c"
+          + "loud.eventarc.v1.ChannelConnection.Label"
+          + "sEntry\032-\n\013LabelsEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005va"
+          + "lue\030\002 \001(\t:\0028\001\"\351\003\n\nEnrollment\022\014\n\004name\030\001 \001"
+          + "(\t\022\013\n\003uid\030\002 \001(\t\022\014\n\004etag\030\003 \001(\t\022/\n\013create_"
+          + "time\030\004 \001(\0132\032.google.protobuf.Timestamp\022/"
+          + "\n\013update_time\030\005 \001(\0132\032.google.protobuf.Ti"
+          + "mestamp\022G\n\006labels\030\006 \003(\01327.google.events."
+          + "cloud.eventarc.v1.Enrollment.LabelsEntry"
+          + "\022Q\n\013annotations\030\007 \003(\0132<.google.events.cl"
+          + "oud.eventarc.v1.Enrollment.AnnotationsEn"
+          + "try\022\024\n\014display_name\030\010 \001(\t\022\021\n\tcel_match\030\t"
+          + " \001(\t\022\023\n\013message_bus\030\n \001(\t\022\023\n\013destination"
+          + "\030\013 \001(\t\032-\n\013LabelsEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005va"
+          + "lue\030\002 \001(\t:\0028\001\0322\n\020AnnotationsEntry\022\013\n\003key"
+          + "\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001\"\372\001\n\rLoggingCon"
+          + "fig\022P\n\014log_severity\030\001 \001(\0162:.google.event"
+          + "s.cloud.eventarc.v1.LoggingConfig.LogSev"
+          + "erity\"\226\001\n\013LogSeverity\022\034\n\030LOG_SEVERITY_UN"
+          + "SPECIFIED\020\000\022\010\n\004NONE\020\001\022\t\n\005DEBUG\020\002\022\010\n\004INFO"
+          + "\020\003\022\n\n\006NOTICE\020\004\022\013\n\007WARNING\020\005\022\t\n\005ERROR\020\006\022\014"
+          + "\n\010CRITICAL\020\007\022\t\n\005ALERT\020\010\022\r\n\tEMERGENCY\020\t\"\367"
+          + "\006\n\017GoogleApiSource\022\014\n\004name\030\001 \001(\t\022\013\n\003uid\030"
+          + "\002 \001(\t\022\014\n\004etag\030\003 \001(\t\022/\n\013create_time\030\004 \001(\013"
+          + "2\032.google.protobuf.Timestamp\022/\n\013update_t"
+          + "ime\030\005 \001(\0132\032.google.protobuf.Timestamp\022L\n"
+          + "\006labels\030\006 \003(\0132<.google.events.cloud.even"
+          + "tarc.v1.GoogleApiSource.LabelsEntry\022V\n\013a"
+          + "nnotations\030\007 \003(\0132A.google.events.cloud.e"
+          + "ventarc.v1.GoogleApiSource.AnnotationsEn"
+          + "try\022\024\n\014display_name\030\010 \001(\t\022\023\n\013destination"
+          + "\030\t \001(\t\022\027\n\017crypto_key_name\030\n \001(\t\022F\n\016loggi"
+          + "ng_config\030\013 \001(\0132..google.events.cloud.ev"
+          + "entarc.v1.LoggingConfig\022n\n\031organization_"
+          + "subscription\030\014 \001(\0132I.google.events.cloud"
+          + ".eventarc.v1.GoogleApiSource.Organizatio"
+          + "nSubscriptionH\000\022f\n\025project_subscriptions"
+          + "\030\r \001(\0132E.google.events.cloud.eventarc.v1"
+          + ".GoogleApiSource.ProjectSubscriptionsH\000\032"
+          + "$\n\024ProjectSubscriptions\022\014\n\004list\030\001 \003(\t\032+\n"
+          + "\030OrganizationSubscription\022\017\n\007enabled\030\001 \001"
+          + "(\010\032-\n\013LabelsEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030"
+          + "\002 \001(\t:\0028\001\0322\n\020AnnotationsEntry\022\013\n\003key\030\001 \001"
+          + "(\t\022\r\n\005value\030\002 \001(\t:\0028\001B\031\n\027wide_scope_subs"
+          + "cription\"+\n\rNetworkConfig\022\032\n\022network_att"
+          + "achment\030\001 \001(\t\"\215\004\n\nMessageBus\022\014\n\004name\030\001 \001"
+          + "(\t\022\013\n\003uid\030\002 \001(\t\022\014\n\004etag\030\003 \001(\t\022/\n\013create_"
+          + "time\030\004 \001(\0132\032.google.protobuf.Timestamp\022/"
+          + "\n\013update_time\030\005 \001(\0132\032.google.protobuf.Ti"
+          + "mestamp\022G\n\006labels\030\006 \003(\01327.google.events."
+          + "cloud.eventarc.v1.MessageBus.LabelsEntry"
+          + "\022Q\n\013annotations\030\007 \003(\0132<.google.events.cl"
+          + "oud.eventarc.v1.MessageBus.AnnotationsEn"
+          + "try\022\024\n\014display_name\030\010 \001(\t\022\027\n\017crypto_key_"
+          + "name\030\n \001(\t\022F\n\016logging_config\030\013 \001(\0132..goo"
+          + "gle.events.cloud.eventarc.v1.LoggingConf"
+          + "ig\032-\n\013LabelsEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030"
+          + "\002 \001(\t:\0028\001\0322\n\020AnnotationsEntry\022\013\n\003key\030\001 \001"
+          + "(\t\022\r\n\005value\030\002 \001(\t:\0028\001\"\236\024\n\010Pipeline\022\014\n\004na"
+          + "me\030\001 \001(\t\022/\n\013create_time\030\002 \001(\0132\032.google.p"
+          + "rotobuf.Timestamp\022/\n\013update_time\030\003 \001(\0132\032"
+          + ".google.protobuf.Timestamp\022E\n\006labels\030\004 \003"
+          + "(\01325.google.events.cloud.eventarc.v1.Pip"
+          + "eline.LabelsEntry\022\013\n\003uid\030\005 \001(\t\022O\n\013annota"
+          + "tions\030\006 \003(\0132:.google.events.cloud.eventa"
+          + "rc.v1.Pipeline.AnnotationsEntry\022\024\n\014displ"
+          + "ay_name\030\007 \001(\t\022K\n\014destinations\030\010 \003(\01325.go"
+          + "ogle.events.cloud.eventarc.v1.Pipeline.D"
+          + "estination\022G\n\nmediations\030\t \003(\01323.google."
+          + "events.cloud.eventarc.v1.Pipeline.Mediat"
+          + "ion\022\027\n\017crypto_key_name\030\n \001(\t\022\\\n\024input_pa"
+          + "yload_format\030\013 \001(\0132>.google.events.cloud"
+          + ".eventarc.v1.Pipeline.MessagePayloadForm"
+          + "at\022F\n\016logging_config\030\014 \001(\0132..google.even"
+          + "ts.cloud.eventarc.v1.LoggingConfig\022K\n\014re"
+          + "try_policy\030\r \001(\01325.google.events.cloud.e"
+          + "ventarc.v1.Pipeline.RetryPolicy\022\014\n\004etag\030"
+          + "c \001(\t\022\025\n\rsatisfies_pzs\030\016 \001(\010\032\233\003\n\024Message"
+          + "PayloadFormat\022a\n\010protobuf\030\001 \001(\0132M.google"
+          + ".events.cloud.eventarc.v1.Pipeline.Messa"
+          + "gePayloadFormat.ProtobufFormatH\000\022Y\n\004avro"
+          + "\030\002 \001(\0132I.google.events.cloud.eventarc.v1"
+          + ".Pipeline.MessagePayloadFormat.AvroForma"
+          + "tH\000\022Y\n\004json\030\003 \001(\0132I.google.events.cloud."
+          + "eventarc.v1.Pipeline.MessagePayloadForma"
+          + "t.JsonFormatH\000\032\014\n\nJsonFormat\032+\n\016Protobuf"
+          + "Format\022\031\n\021schema_definition\030\001 \001(\t\032\'\n\nAvr"
+          + "oFormat\022\031\n\021schema_definition\030\001 \001(\tB\006\n\004ki"
+          + "nd\032\331\007\n\013Destination\022[\n\016network_config\030\001 \001"
+          + "(\0132C.google.events.cloud.eventarc.v1.Pip"
+          + "eline.Destination.NetworkConfig\022[\n\rhttp_"
+          + "endpoint\030\002 \001(\0132B.google.events.cloud.eve"
+          + "ntarc.v1.Pipeline.Destination.HttpEndpoi"
+          + "ntH\000\022\022\n\010workflow\030\003 \001(\tH\000\022\025\n\013message_bus\030"
+          + "\004 \001(\tH\000\022\017\n\005topic\030\010 \001(\tH\000\022i\n\025authenticati"
+          + "on_config\030\005 \001(\0132J.google.events.cloud.ev"
+          + "entarc.v1.Pipeline.Destination.Authentic"
+          + "ationConfig\022]\n\025output_payload_format\030\006 \001"
+          + "(\0132>.google.events.cloud.eventarc.v1.Pip"
+          + "eline.MessagePayloadFormat\032+\n\rNetworkCon"
+          + "fig\022\032\n\022network_attachment\030\001 \001(\t\032=\n\014HttpE"
+          + "ndpoint\022\013\n\003uri\030\001 \001(\t\022 \n\030message_binding_"
+          + "template\030\003 \001(\t\032\203\003\n\024AuthenticationConfig\022"
+          + "k\n\013google_oidc\030\001 \001(\0132T.google.events.clo"
+          + "ud.eventarc.v1.Pipeline.Destination.Auth"
+          + "enticationConfig.OidcTokenH\000\022l\n\013oauth_to"
+          + "ken\030\002 \001(\0132U.google.events.cloud.eventarc"
+          + ".v1.Pipeline.Destination.AuthenticationC"
+          + "onfig.OAuthTokenH\000\0326\n\tOidcToken\022\027\n\017servi"
+          + "ce_account\030\001 \001(\t\022\020\n\010audience\030\002 \001(\t\0324\n\nOA"
+          + "uthToken\022\027\n\017service_account\030\001 \001(\t\022\r\n\005sco"
+          + "pe\030\002 \001(\tB\"\n authentication_method_descri"
+          + "ptorB\030\n\026destination_descriptor\032\264\001\n\tMedia"
+          + "tion\022\\\n\016transformation\030\001 \001(\0132B.google.ev"
+          + "ents.cloud.eventarc.v1.Pipeline.Mediatio"
+          + "n.TransformationH\000\0321\n\016Transformation\022\037\n\027"
+          + "transformation_template\030\001 \001(\tB\026\n\024mediati"
+          + "on_descriptor\032\213\001\n\013RetryPolicy\022\024\n\014max_att"
+          + "empts\030\001 \001(\005\0222\n\017min_retry_delay\030\002 \001(\0132\031.g"
+          + "oogle.protobuf.Duration\0222\n\017max_retry_del"
+          + "ay\030\003 \001(\0132\031.google.protobuf.Duration\032-\n\013L"
+          + "abelsEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\002"
+          + "8\001\0322\n\020AnnotationsEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005v"
+          + "alue\030\002 \001(\t:\0028\001\"\325\006\n\007Trigger\022\014\n\004name\030\001 \001(\t"
+          + "\022\013\n\003uid\030\002 \001(\t\022/\n\013create_time\030\005 \001(\0132\032.goo"
+          + "gle.protobuf.Timestamp\022/\n\013update_time\030\006 "
+          + "\001(\0132\032.google.protobuf.Timestamp\022C\n\revent"
+          + "_filters\030\010 \003(\0132,.google.events.cloud.eve"
+          + "ntarc.v1.EventFilter\022\027\n\017service_account\030"
+          + "\t \001(\t\022A\n\013destination\030\n \001(\0132,.google.even"
+          + "ts.cloud.eventarc.v1.Destination\022=\n\ttran"
+          + "sport\030\013 \001(\0132*.google.events.cloud.eventa"
+          + "rc.v1.Transport\022D\n\006labels\030\014 \003(\01324.google"
+          + ".events.cloud.eventarc.v1.Trigger.Labels"
+          + "Entry\022\017\n\007channel\030\r \001(\t\022L\n\nconditions\030\017 \003"
+          + "(\01328.google.events.cloud.eventarc.v1.Tri"
+          + "gger.ConditionsEntry\022\037\n\027event_data_conte"
+          + "nt_type\030\020 \001(\t\022\025\n\rsatisfies_pzs\030\023 \001(\010\022J\n\014"
+          + "retry_policy\030\024 \001(\01324.google.events.cloud"
+          + ".eventarc.v1.Trigger.RetryPolicy\022\014\n\004etag"
+          + "\030c \001(\t\032#\n\013RetryPolicy\022\024\n\014max_attempts\030\001 "
+          + "\001(\005\032-\n\013LabelsEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value"
+          + "\030\002 \001(\t:\0028\001\032b\n\017ConditionsEntry\022\013\n\003key\030\001 \001"
+          + "(\t\022>\n\005value\030\002 \001(\0132/.google.events.cloud."
+          + "eventarc.v1.StateCondition:\0028\001\"A\n\013EventF"
+          + "ilter\022\021\n\tattribute\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\022"
+          + "\020\n\010operator\030\003 \001(\t\"A\n\016StateCondition\022\036\n\004c"
+          + "ode\030\001 \001(\0162\020.google.rpc.Code\022\017\n\007message\030\002"
+          + " \001(\t\"\316\002\n\013Destination\022>\n\tcloud_run\030\001 \001(\0132"
+          + ").google.events.cloud.eventarc.v1.CloudR"
+          + "unH\000\022\030\n\016cloud_function\030\002 \001(\tH\000\0223\n\003gke\030\003 "
+          + "\001(\0132$.google.events.cloud.eventarc.v1.GK"
+          + "EH\000\022\022\n\010workflow\030\004 \001(\tH\000\022F\n\rhttp_endpoint"
+          + "\030\005 \001(\0132-.google.events.cloud.eventarc.v1"
+          + ".HttpEndpointH\000\022F\n\016network_config\030\006 \001(\0132"
+          + "..google.events.cloud.eventarc.v1.Networ"
+          + "kConfigB\014\n\ndescriptor\"V\n\tTransport\0229\n\006pu"
+          + "bsub\030\001 \001(\0132\'.google.events.cloud.eventar"
+          + "c.v1.PubsubH\000B\016\n\014intermediary\"9\n\010CloudRu"
+          + "n\022\017\n\007service\030\001 \001(\t\022\014\n\004path\030\002 \001(\t\022\016\n\006regi"
+          + "on\030\003 \001(\t\"Z\n\003GKE\022\017\n\007cluster\030\001 \001(\t\022\020\n\010loca"
+          + "tion\030\002 \001(\t\022\021\n\tnamespace\030\003 \001(\t\022\017\n\007service"
+          + "\030\004 \001(\t\022\014\n\004path\030\005 \001(\t\"-\n\006Pubsub\022\r\n\005topic\030"
+          + "\001 \001(\t\022\024\n\014subscription\030\002 \001(\t\"\033\n\014HttpEndpo"
+          + "int\022\013\n\003uri\030\001 \001(\t\"M\n\020TriggerEventData\0229\n\007"
+          + "payload\030\001 \001(\0132(.google.events.cloud.even"
+          + "tarc.v1.Trigger\"M\n\020ChannelEventData\0229\n\007p"
+          + "ayload\030\001 \001(\0132(.google.events.cloud.event"
+          + "arc.v1.Channel\"a\n\032ChannelConnectionEvent"
+          + "Data\022C\n\007payload\030\001 \001(\01322.google.events.cl"
+          + "oud.eventarc.v1.ChannelConnection\"S\n\023Mes"
+          + "sageBusEventData\022<\n\007payload\030\001 \001(\0132+.goog"
+          + "le.events.cloud.eventarc.v1.MessageBus\"S"
+          + "\n\023EnrollmentEventData\022<\n\007payload\030\001 \001(\0132+"
+          + ".google.events.cloud.eventarc.v1.Enrollm"
+          + "ent\"O\n\021PipelineEventData\022:\n\007payload\030\001 \001("
+          + "\0132).google.events.cloud.eventarc.v1.Pipe"
+          + "line\"]\n\030GoogleApiSourceEventData\022A\n\007payl"
+          + "oad\030\001 \001(\01320.google.events.cloud.eventarc"
+          + ".v1.GoogleApiSourceB\232\001\n#com.google.event"
+          + "s.cloud.eventarc.v1P\001\252\002(Google.Events.Pr"
+          + "otobuf.Cloud.Eventarc.V1\312\002\037Google\\Events"
+          + "\\Cloud\\Eventarc\\V1\352\002#Google::Events::Clo"
+          + "ud::Eventarc::V1b\006proto3"
     };
     descriptor =
         com.google.protobuf.Descriptors.FileDescriptor.internalBuildGeneratedFileFrom(
             descriptorData,
             new com.google.protobuf.Descriptors.FileDescriptor[] {
+              com.google.protobuf.DurationProto.getDescriptor(),
               com.google.protobuf.TimestampProto.getDescriptor(),
               com.google.rpc.CodeProto.getDescriptor(),
             });
@@ -180,7 +473,17 @@ public final class Data {
               "State",
               "ActivationToken",
               "CryptoKeyName",
+              "SatisfiesPzs",
+              "Labels",
               "Transport",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Channel_LabelsEntry_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Channel_descriptor.getNestedTypes().get(0);
+    internal_static_google_events_cloud_eventarc_v1_Channel_LabelsEntry_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Channel_LabelsEntry_descriptor,
+            new java.lang.String[] {
+              "Key", "Value",
             });
     internal_static_google_events_cloud_eventarc_v1_ChannelConnection_descriptor =
         getDescriptor().getMessageTypes().get(1);
@@ -188,10 +491,337 @@ public final class Data {
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_ChannelConnection_descriptor,
             new java.lang.String[] {
-              "Name", "Uid", "Channel", "CreateTime", "UpdateTime",
+              "Name", "Uid", "Channel", "CreateTime", "UpdateTime", "Labels",
+            });
+    internal_static_google_events_cloud_eventarc_v1_ChannelConnection_LabelsEntry_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_ChannelConnection_descriptor
+            .getNestedTypes()
+            .get(0);
+    internal_static_google_events_cloud_eventarc_v1_ChannelConnection_LabelsEntry_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_ChannelConnection_LabelsEntry_descriptor,
+            new java.lang.String[] {
+              "Key", "Value",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Enrollment_descriptor =
+        getDescriptor().getMessageTypes().get(2);
+    internal_static_google_events_cloud_eventarc_v1_Enrollment_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Enrollment_descriptor,
+            new java.lang.String[] {
+              "Name",
+              "Uid",
+              "Etag",
+              "CreateTime",
+              "UpdateTime",
+              "Labels",
+              "Annotations",
+              "DisplayName",
+              "CelMatch",
+              "MessageBus",
+              "Destination",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Enrollment_LabelsEntry_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Enrollment_descriptor
+            .getNestedTypes()
+            .get(0);
+    internal_static_google_events_cloud_eventarc_v1_Enrollment_LabelsEntry_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Enrollment_LabelsEntry_descriptor,
+            new java.lang.String[] {
+              "Key", "Value",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Enrollment_AnnotationsEntry_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Enrollment_descriptor
+            .getNestedTypes()
+            .get(1);
+    internal_static_google_events_cloud_eventarc_v1_Enrollment_AnnotationsEntry_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Enrollment_AnnotationsEntry_descriptor,
+            new java.lang.String[] {
+              "Key", "Value",
+            });
+    internal_static_google_events_cloud_eventarc_v1_LoggingConfig_descriptor =
+        getDescriptor().getMessageTypes().get(3);
+    internal_static_google_events_cloud_eventarc_v1_LoggingConfig_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_LoggingConfig_descriptor,
+            new java.lang.String[] {
+              "LogSeverity",
+            });
+    internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_descriptor =
+        getDescriptor().getMessageTypes().get(4);
+    internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_descriptor,
+            new java.lang.String[] {
+              "Name",
+              "Uid",
+              "Etag",
+              "CreateTime",
+              "UpdateTime",
+              "Labels",
+              "Annotations",
+              "DisplayName",
+              "Destination",
+              "CryptoKeyName",
+              "LoggingConfig",
+              "OrganizationSubscription",
+              "ProjectSubscriptions",
+              "WideScopeSubscription",
+            });
+    internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_ProjectSubscriptions_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_descriptor
+            .getNestedTypes()
+            .get(0);
+    internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_ProjectSubscriptions_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_ProjectSubscriptions_descriptor,
+            new java.lang.String[] {
+              "List",
+            });
+    internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_OrganizationSubscription_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_descriptor
+            .getNestedTypes()
+            .get(1);
+    internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_OrganizationSubscription_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_OrganizationSubscription_descriptor,
+            new java.lang.String[] {
+              "Enabled",
+            });
+    internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_LabelsEntry_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_descriptor
+            .getNestedTypes()
+            .get(2);
+    internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_LabelsEntry_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_LabelsEntry_descriptor,
+            new java.lang.String[] {
+              "Key", "Value",
+            });
+    internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_AnnotationsEntry_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_descriptor
+            .getNestedTypes()
+            .get(3);
+    internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_AnnotationsEntry_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_GoogleApiSource_AnnotationsEntry_descriptor,
+            new java.lang.String[] {
+              "Key", "Value",
+            });
+    internal_static_google_events_cloud_eventarc_v1_NetworkConfig_descriptor =
+        getDescriptor().getMessageTypes().get(5);
+    internal_static_google_events_cloud_eventarc_v1_NetworkConfig_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_NetworkConfig_descriptor,
+            new java.lang.String[] {
+              "NetworkAttachment",
+            });
+    internal_static_google_events_cloud_eventarc_v1_MessageBus_descriptor =
+        getDescriptor().getMessageTypes().get(6);
+    internal_static_google_events_cloud_eventarc_v1_MessageBus_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_MessageBus_descriptor,
+            new java.lang.String[] {
+              "Name",
+              "Uid",
+              "Etag",
+              "CreateTime",
+              "UpdateTime",
+              "Labels",
+              "Annotations",
+              "DisplayName",
+              "CryptoKeyName",
+              "LoggingConfig",
+            });
+    internal_static_google_events_cloud_eventarc_v1_MessageBus_LabelsEntry_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_MessageBus_descriptor
+            .getNestedTypes()
+            .get(0);
+    internal_static_google_events_cloud_eventarc_v1_MessageBus_LabelsEntry_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_MessageBus_LabelsEntry_descriptor,
+            new java.lang.String[] {
+              "Key", "Value",
+            });
+    internal_static_google_events_cloud_eventarc_v1_MessageBus_AnnotationsEntry_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_MessageBus_descriptor
+            .getNestedTypes()
+            .get(1);
+    internal_static_google_events_cloud_eventarc_v1_MessageBus_AnnotationsEntry_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_MessageBus_AnnotationsEntry_descriptor,
+            new java.lang.String[] {
+              "Key", "Value",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_descriptor =
+        getDescriptor().getMessageTypes().get(7);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_descriptor,
+            new java.lang.String[] {
+              "Name",
+              "CreateTime",
+              "UpdateTime",
+              "Labels",
+              "Uid",
+              "Annotations",
+              "DisplayName",
+              "Destinations",
+              "Mediations",
+              "CryptoKeyName",
+              "InputPayloadFormat",
+              "LoggingConfig",
+              "RetryPolicy",
+              "Etag",
+              "SatisfiesPzs",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_descriptor.getNestedTypes().get(0);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_descriptor,
+            new java.lang.String[] {
+              "Protobuf", "Avro", "Json", "Kind",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_JsonFormat_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_descriptor
+            .getNestedTypes()
+            .get(0);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_JsonFormat_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_JsonFormat_descriptor,
+            new java.lang.String[] {});
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_ProtobufFormat_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_descriptor
+            .getNestedTypes()
+            .get(1);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_ProtobufFormat_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_ProtobufFormat_descriptor,
+            new java.lang.String[] {
+              "SchemaDefinition",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_AvroFormat_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_descriptor
+            .getNestedTypes()
+            .get(2);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_AvroFormat_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_MessagePayloadFormat_AvroFormat_descriptor,
+            new java.lang.String[] {
+              "SchemaDefinition",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_descriptor.getNestedTypes().get(1);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_descriptor,
+            new java.lang.String[] {
+              "NetworkConfig",
+              "HttpEndpoint",
+              "Workflow",
+              "MessageBus",
+              "Topic",
+              "AuthenticationConfig",
+              "OutputPayloadFormat",
+              "DestinationDescriptor",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_NetworkConfig_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_descriptor
+            .getNestedTypes()
+            .get(0);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_NetworkConfig_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_NetworkConfig_descriptor,
+            new java.lang.String[] {
+              "NetworkAttachment",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_HttpEndpoint_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_descriptor
+            .getNestedTypes()
+            .get(1);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_HttpEndpoint_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_HttpEndpoint_descriptor,
+            new java.lang.String[] {
+              "Uri", "MessageBindingTemplate",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_descriptor
+            .getNestedTypes()
+            .get(2);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_descriptor,
+            new java.lang.String[] {
+              "GoogleOidc", "OauthToken", "AuthenticationMethodDescriptor",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_OidcToken_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_descriptor
+            .getNestedTypes()
+            .get(0);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_OidcToken_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_OidcToken_descriptor,
+            new java.lang.String[] {
+              "ServiceAccount", "Audience",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_OAuthToken_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_descriptor
+            .getNestedTypes()
+            .get(1);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_OAuthToken_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_Destination_AuthenticationConfig_OAuthToken_descriptor,
+            new java.lang.String[] {
+              "ServiceAccount", "Scope",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Mediation_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_descriptor.getNestedTypes().get(2);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Mediation_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_Mediation_descriptor,
+            new java.lang.String[] {
+              "Transformation", "MediationDescriptor",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Mediation_Transformation_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_Mediation_descriptor
+            .getNestedTypes()
+            .get(0);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_Mediation_Transformation_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_Mediation_Transformation_descriptor,
+            new java.lang.String[] {
+              "TransformationTemplate",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_RetryPolicy_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_descriptor.getNestedTypes().get(3);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_RetryPolicy_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_RetryPolicy_descriptor,
+            new java.lang.String[] {
+              "MaxAttempts", "MinRetryDelay", "MaxRetryDelay",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_LabelsEntry_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_descriptor.getNestedTypes().get(4);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_LabelsEntry_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_LabelsEntry_descriptor,
+            new java.lang.String[] {
+              "Key", "Value",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_AnnotationsEntry_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Pipeline_descriptor.getNestedTypes().get(5);
+    internal_static_google_events_cloud_eventarc_v1_Pipeline_AnnotationsEntry_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Pipeline_AnnotationsEntry_descriptor,
+            new java.lang.String[] {
+              "Key", "Value",
             });
     internal_static_google_events_cloud_eventarc_v1_Trigger_descriptor =
-        getDescriptor().getMessageTypes().get(2);
+        getDescriptor().getMessageTypes().get(8);
     internal_static_google_events_cloud_eventarc_v1_Trigger_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_Trigger_descriptor,
@@ -208,10 +838,20 @@ public final class Data {
               "Channel",
               "Conditions",
               "EventDataContentType",
+              "SatisfiesPzs",
+              "RetryPolicy",
               "Etag",
             });
-    internal_static_google_events_cloud_eventarc_v1_Trigger_LabelsEntry_descriptor =
+    internal_static_google_events_cloud_eventarc_v1_Trigger_RetryPolicy_descriptor =
         internal_static_google_events_cloud_eventarc_v1_Trigger_descriptor.getNestedTypes().get(0);
+    internal_static_google_events_cloud_eventarc_v1_Trigger_RetryPolicy_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_Trigger_RetryPolicy_descriptor,
+            new java.lang.String[] {
+              "MaxAttempts",
+            });
+    internal_static_google_events_cloud_eventarc_v1_Trigger_LabelsEntry_descriptor =
+        internal_static_google_events_cloud_eventarc_v1_Trigger_descriptor.getNestedTypes().get(1);
     internal_static_google_events_cloud_eventarc_v1_Trigger_LabelsEntry_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_Trigger_LabelsEntry_descriptor,
@@ -219,7 +859,7 @@ public final class Data {
               "Key", "Value",
             });
     internal_static_google_events_cloud_eventarc_v1_Trigger_ConditionsEntry_descriptor =
-        internal_static_google_events_cloud_eventarc_v1_Trigger_descriptor.getNestedTypes().get(1);
+        internal_static_google_events_cloud_eventarc_v1_Trigger_descriptor.getNestedTypes().get(2);
     internal_static_google_events_cloud_eventarc_v1_Trigger_ConditionsEntry_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_Trigger_ConditionsEntry_descriptor,
@@ -227,7 +867,7 @@ public final class Data {
               "Key", "Value",
             });
     internal_static_google_events_cloud_eventarc_v1_EventFilter_descriptor =
-        getDescriptor().getMessageTypes().get(3);
+        getDescriptor().getMessageTypes().get(9);
     internal_static_google_events_cloud_eventarc_v1_EventFilter_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_EventFilter_descriptor,
@@ -235,7 +875,7 @@ public final class Data {
               "Attribute", "Value", "Operator",
             });
     internal_static_google_events_cloud_eventarc_v1_StateCondition_descriptor =
-        getDescriptor().getMessageTypes().get(4);
+        getDescriptor().getMessageTypes().get(10);
     internal_static_google_events_cloud_eventarc_v1_StateCondition_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_StateCondition_descriptor,
@@ -243,15 +883,21 @@ public final class Data {
               "Code", "Message",
             });
     internal_static_google_events_cloud_eventarc_v1_Destination_descriptor =
-        getDescriptor().getMessageTypes().get(5);
+        getDescriptor().getMessageTypes().get(11);
     internal_static_google_events_cloud_eventarc_v1_Destination_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_Destination_descriptor,
             new java.lang.String[] {
-              "CloudRun", "CloudFunction", "Gke", "Workflow", "Descriptor",
+              "CloudRun",
+              "CloudFunction",
+              "Gke",
+              "Workflow",
+              "HttpEndpoint",
+              "NetworkConfig",
+              "Descriptor",
             });
     internal_static_google_events_cloud_eventarc_v1_Transport_descriptor =
-        getDescriptor().getMessageTypes().get(6);
+        getDescriptor().getMessageTypes().get(12);
     internal_static_google_events_cloud_eventarc_v1_Transport_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_Transport_descriptor,
@@ -259,7 +905,7 @@ public final class Data {
               "Pubsub", "Intermediary",
             });
     internal_static_google_events_cloud_eventarc_v1_CloudRun_descriptor =
-        getDescriptor().getMessageTypes().get(7);
+        getDescriptor().getMessageTypes().get(13);
     internal_static_google_events_cloud_eventarc_v1_CloudRun_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_CloudRun_descriptor,
@@ -267,7 +913,7 @@ public final class Data {
               "Service", "Path", "Region",
             });
     internal_static_google_events_cloud_eventarc_v1_GKE_descriptor =
-        getDescriptor().getMessageTypes().get(8);
+        getDescriptor().getMessageTypes().get(14);
     internal_static_google_events_cloud_eventarc_v1_GKE_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_GKE_descriptor,
@@ -275,15 +921,23 @@ public final class Data {
               "Cluster", "Location", "Namespace", "Service", "Path",
             });
     internal_static_google_events_cloud_eventarc_v1_Pubsub_descriptor =
-        getDescriptor().getMessageTypes().get(9);
+        getDescriptor().getMessageTypes().get(15);
     internal_static_google_events_cloud_eventarc_v1_Pubsub_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_Pubsub_descriptor,
             new java.lang.String[] {
               "Topic", "Subscription",
             });
+    internal_static_google_events_cloud_eventarc_v1_HttpEndpoint_descriptor =
+        getDescriptor().getMessageTypes().get(16);
+    internal_static_google_events_cloud_eventarc_v1_HttpEndpoint_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_HttpEndpoint_descriptor,
+            new java.lang.String[] {
+              "Uri",
+            });
     internal_static_google_events_cloud_eventarc_v1_TriggerEventData_descriptor =
-        getDescriptor().getMessageTypes().get(10);
+        getDescriptor().getMessageTypes().get(17);
     internal_static_google_events_cloud_eventarc_v1_TriggerEventData_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_TriggerEventData_descriptor,
@@ -291,7 +945,7 @@ public final class Data {
               "Payload",
             });
     internal_static_google_events_cloud_eventarc_v1_ChannelEventData_descriptor =
-        getDescriptor().getMessageTypes().get(11);
+        getDescriptor().getMessageTypes().get(18);
     internal_static_google_events_cloud_eventarc_v1_ChannelEventData_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_ChannelEventData_descriptor,
@@ -299,13 +953,46 @@ public final class Data {
               "Payload",
             });
     internal_static_google_events_cloud_eventarc_v1_ChannelConnectionEventData_descriptor =
-        getDescriptor().getMessageTypes().get(12);
+        getDescriptor().getMessageTypes().get(19);
     internal_static_google_events_cloud_eventarc_v1_ChannelConnectionEventData_fieldAccessorTable =
         new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
             internal_static_google_events_cloud_eventarc_v1_ChannelConnectionEventData_descriptor,
             new java.lang.String[] {
               "Payload",
             });
+    internal_static_google_events_cloud_eventarc_v1_MessageBusEventData_descriptor =
+        getDescriptor().getMessageTypes().get(20);
+    internal_static_google_events_cloud_eventarc_v1_MessageBusEventData_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_MessageBusEventData_descriptor,
+            new java.lang.String[] {
+              "Payload",
+            });
+    internal_static_google_events_cloud_eventarc_v1_EnrollmentEventData_descriptor =
+        getDescriptor().getMessageTypes().get(21);
+    internal_static_google_events_cloud_eventarc_v1_EnrollmentEventData_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_EnrollmentEventData_descriptor,
+            new java.lang.String[] {
+              "Payload",
+            });
+    internal_static_google_events_cloud_eventarc_v1_PipelineEventData_descriptor =
+        getDescriptor().getMessageTypes().get(22);
+    internal_static_google_events_cloud_eventarc_v1_PipelineEventData_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_PipelineEventData_descriptor,
+            new java.lang.String[] {
+              "Payload",
+            });
+    internal_static_google_events_cloud_eventarc_v1_GoogleApiSourceEventData_descriptor =
+        getDescriptor().getMessageTypes().get(23);
+    internal_static_google_events_cloud_eventarc_v1_GoogleApiSourceEventData_fieldAccessorTable =
+        new com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+            internal_static_google_events_cloud_eventarc_v1_GoogleApiSourceEventData_descriptor,
+            new java.lang.String[] {
+              "Payload",
+            });
+    com.google.protobuf.DurationProto.getDescriptor();
     com.google.protobuf.TimestampProto.getDescriptor();
     com.google.rpc.CodeProto.getDescriptor();
   }

@@ -1,5 +1,5 @@
 /*
- * Copyright 2025 Google LLC
+ * Copyright 2026 Google LLC
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -292,7 +292,7 @@ public interface ChannelOrBuilder
    *
    *
    * <pre>
-   * Resource name of a KMS crypto key (managed by the user) used to
+   * Optional. Resource name of a KMS crypto key (managed by the user) used to
    * encrypt/decrypt their event data.
    * It must match the pattern
    * `projects/&#42;&#47;locations/&#42;&#47;keyRings/&#42;&#47;cryptoKeys/&#42;`.
@@ -308,7 +308,7 @@ public interface ChannelOrBuilder
    *
    *
    * <pre>
-   * Resource name of a KMS crypto key (managed by the user) used to
+   * Optional. Resource name of a KMS crypto key (managed by the user) used to
    * encrypt/decrypt their event data.
    * It must match the pattern
    * `projects/&#42;&#47;locations/&#42;&#47;keyRings/&#42;&#47;cryptoKeys/&#42;`.
@@ -319,6 +319,83 @@ public interface ChannelOrBuilder
    * @return The bytes for cryptoKeyName.
    */
   com.google.protobuf.ByteString getCryptoKeyNameBytes();
+
+  /**
+   *
+   *
+   * <pre>
+   * Output only. Whether or not this Channel satisfies the requirements of
+   * physical zone separation
+   * </pre>
+   *
+   * <code>bool satisfies_pzs = 12;</code>
+   *
+   * @return The satisfiesPzs.
+   */
+  boolean getSatisfiesPzs();
+
+  /**
+   *
+   *
+   * <pre>
+   * Optional. Resource labels.
+   * </pre>
+   *
+   * <code>map&lt;string, string&gt; labels = 13;</code>
+   */
+  int getLabelsCount();
+
+  /**
+   *
+   *
+   * <pre>
+   * Optional. Resource labels.
+   * </pre>
+   *
+   * <code>map&lt;string, string&gt; labels = 13;</code>
+   */
+  boolean containsLabels(java.lang.String key);
+
+  /** Use {@link #getLabelsMap()} instead. */
+  @java.lang.Deprecated
+  java.util.Map<java.lang.String, java.lang.String> getLabels();
+
+  /**
+   *
+   *
+   * <pre>
+   * Optional. Resource labels.
+   * </pre>
+   *
+   * <code>map&lt;string, string&gt; labels = 13;</code>
+   */
+  java.util.Map<java.lang.String, java.lang.String> getLabelsMap();
+
+  /**
+   *
+   *
+   * <pre>
+   * Optional. Resource labels.
+   * </pre>
+   *
+   * <code>map&lt;string, string&gt; labels = 13;</code>
+   */
+  /* nullable */
+  java.lang.String getLabelsOrDefault(
+      java.lang.String key,
+      /* nullable */
+      java.lang.String defaultValue);
+
+  /**
+   *
+   *
+   * <pre>
+   * Optional. Resource labels.
+   * </pre>
+   *
+   * <code>map&lt;string, string&gt; labels = 13;</code>
+   */
+  java.lang.String getLabelsOrThrow(java.lang.String key);
 
   public com.google.events.cloud.eventarc.v1.Channel.TransportCase getTransportCase();
 }

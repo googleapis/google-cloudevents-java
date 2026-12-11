@@ -1,5 +1,5 @@
 /*
- * Copyright 2025 Google LLC
+ * Copyright 2026 Google LLC
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -25,6 +25,7 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
+import java.util.Collections;
 import java.util.List;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
@@ -63,7 +64,11 @@ public class AlertDataTest {
   }
 
   public List<String> getDataFiles(String eventType) throws IOException {
-    try (Stream<Path> walk = Files.walk(Paths.get(testDataPath)); ) {
+    Path packageDataDir = Paths.get(testDataPath, "google/events/firebase/firebasealerts/v1");
+    if (!Files.isDirectory(packageDataDir)) {
+      return Collections.emptyList();
+    }
+    try (Stream<Path> walk = Files.walk(packageDataDir); ) {
       List<String> result =
           walk.filter(Files::isRegularFile).map(x -> x.toString()).collect(Collectors.toList());
       return result.stream().filter(file -> file.contains(eventType)).collect(Collectors.toList());
