@@ -1,5 +1,5 @@
 /*
- * Copyright 2025 Google LLC
+ * Copyright 2026 Google LLC
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -55,7 +55,7 @@ public final class Data {
       "\n8google/events/cloud/beyondcorp/appgate"
           + "ways/v1/data.proto\022-google.events.cloud."
           + "beyondcorp.appgateways.v1\032\037google/protob"
-          + "uf/timestamp.proto\"\236\007\n\nAppGateway\022\014\n\004nam"
+          + "uf/timestamp.proto\"\372\007\n\nAppGateway\022\014\n\004nam"
           + "e\030\001 \001(\t\022/\n\013create_time\030\002 \001(\0132\032.google.pr"
           + "otobuf.Timestamp\022/\n\013update_time\030\003 \001(\0132\032."
           + "google.protobuf.Timestamp\022U\n\006labels\030\004 \003("
@@ -70,24 +70,26 @@ public final class Data {
           + "vents.cloud.beyondcorp.appgateways.v1.Ap"
           + "pGateway.AllocatedConnection\022U\n\thost_typ"
           + "e\030\013 \001(\0162B.google.events.cloud.beyondcorp"
-          + ".appgateways.v1.AppGateway.HostType\032<\n\023A"
-          + "llocatedConnection\022\017\n\007psc_uri\030\001 \001(\t\022\024\n\014i"
-          + "ngress_port\030\002 \001(\005\032-\n\013LabelsEntry\022\013\n\003key\030"
-          + "\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001\"+\n\004Type\022\024\n\020TYPE"
-          + "_UNSPECIFIED\020\000\022\r\n\tTCP_PROXY\020\001\"_\n\005State\022\025"
-          + "\n\021STATE_UNSPECIFIED\020\000\022\014\n\010CREATING\020\001\022\013\n\007C"
-          + "REATED\020\002\022\014\n\010UPDATING\020\003\022\014\n\010DELETING\020\004\022\010\n\004"
-          + "DOWN\020\005\";\n\010HostType\022\031\n\025HOST_TYPE_UNSPECIF"
-          + "IED\020\000\022\024\n\020GCP_REGIONAL_MIG\020\001\"r\n\023AppGatewa"
-          + "yEventData\022O\n\007payload\030\001 \001(\01329.google.eve"
-          + "nts.cloud.beyondcorp.appgateways.v1.AppG"
-          + "atewayH\000\210\001\001B\n\n\010_payloadB\323\001\n1com.google.e"
-          + "vents.cloud.beyondcorp.appgateways.v1P\001\252"
-          + "\0026Google.Events.Protobuf.Cloud.BeyondCor"
-          + "p.AppGateways.V1\312\002-Google\\Events\\Cloud\\B"
-          + "eyondCorp\\AppGateways\\V1\352\0022Google::Event"
-          + "s::Cloud::BeyondCorp::AppGateways::V1b\006p"
-          + "roto3"
+          + ".appgateways.v1.AppGateway.HostType\022\032\n\rs"
+          + "atisfies_pzs\030\014 \001(\010H\000\210\001\001\022\032\n\rsatisfies_pzi"
+          + "\030\r \001(\010H\001\210\001\001\032<\n\023AllocatedConnection\022\017\n\007ps"
+          + "c_uri\030\001 \001(\t\022\024\n\014ingress_port\030\002 \001(\005\032-\n\013Lab"
+          + "elsEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001"
+          + "\"+\n\004Type\022\024\n\020TYPE_UNSPECIFIED\020\000\022\r\n\tTCP_PR"
+          + "OXY\020\001\"_\n\005State\022\025\n\021STATE_UNSPECIFIED\020\000\022\014\n"
+          + "\010CREATING\020\001\022\013\n\007CREATED\020\002\022\014\n\010UPDATING\020\003\022\014"
+          + "\n\010DELETING\020\004\022\010\n\004DOWN\020\005\";\n\010HostType\022\031\n\025HO"
+          + "ST_TYPE_UNSPECIFIED\020\000\022\024\n\020GCP_REGIONAL_MI"
+          + "G\020\001B\020\n\016_satisfies_pzsB\020\n\016_satisfies_pzi\""
+          + "r\n\023AppGatewayEventData\022O\n\007payload\030\001 \001(\0132"
+          + "9.google.events.cloud.beyondcorp.appgate"
+          + "ways.v1.AppGatewayH\000\210\001\001B\n\n\010_payloadB\323\001\n1"
+          + "com.google.events.cloud.beyondcorp.appga"
+          + "teways.v1P\001\252\0026Google.Events.Protobuf.Clo"
+          + "ud.BeyondCorp.AppGateways.V1\312\002-Google\\Ev"
+          + "ents\\Cloud\\BeyondCorp\\AppGateways\\V1\352\0022G"
+          + "oogle::Events::Cloud::BeyondCorp::AppGat"
+          + "eways::V1b\006proto3"
     };
     descriptor =
         com.google.protobuf.Descriptors.FileDescriptor.internalBuildGeneratedFileFrom(
@@ -112,6 +114,10 @@ public final class Data {
               "Uri",
               "AllocatedConnections",
               "HostType",
+              "SatisfiesPzs",
+              "SatisfiesPzi",
+              "SatisfiesPzs",
+              "SatisfiesPzi",
             });
     internal_static_google_events_cloud_beyondcorp_appgateways_v1_AppGateway_AllocatedConnection_descriptor =
         internal_static_google_events_cloud_beyondcorp_appgateways_v1_AppGateway_descriptor
