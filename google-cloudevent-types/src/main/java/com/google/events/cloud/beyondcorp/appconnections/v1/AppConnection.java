@@ -1,5 +1,5 @@
 /*
- * Copyright 2025 Google LLC
+ * Copyright 2026 Google LLC
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -25,7 +25,7 @@ package com.google.events.cloud.beyondcorp.appconnections.v1;
  * A BeyondCorp AppConnection resource represents a BeyondCorp protected
  * AppConnection to a remote application. It creates all the necessary GCP
  * components needed for creating a BeyondCorp protected AppConnection. Multiple
- * connectors can be authorised for a single AppConnection.
+ * connectors can be authorized for a single AppConnection.
  * </pre>
  *
  * Protobuf type {@code google.events.cloud.beyondcorp.appconnections.v1.AppConnection}
@@ -2872,6 +2872,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
     }
   }
 
+  private int bitField0_;
   public static final int NAME_FIELD_NUMBER = 1;
 
   @SuppressWarnings("serial")
@@ -3359,7 +3360,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
    *
    * <pre>
    * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-   * authorised to be associated with this AppConnection.
+   * authorized to be associated with this AppConnection.
    * </pre>
    *
    * <code>repeated string connectors = 9;</code>
@@ -3375,7 +3376,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
    *
    * <pre>
    * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-   * authorised to be associated with this AppConnection.
+   * authorized to be associated with this AppConnection.
    * </pre>
    *
    * <code>repeated string connectors = 9;</code>
@@ -3391,7 +3392,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
    *
    * <pre>
    * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-   * authorised to be associated with this AppConnection.
+   * authorized to be associated with this AppConnection.
    * </pre>
    *
    * <code>repeated string connectors = 9;</code>
@@ -3408,7 +3409,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
    *
    * <pre>
    * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-   * authorised to be associated with this AppConnection.
+   * authorized to be associated with this AppConnection.
    * </pre>
    *
    * <code>repeated string connectors = 9;</code>
@@ -3518,6 +3519,76 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
         : gateway_;
   }
 
+  public static final int SATISFIES_PZS_FIELD_NUMBER = 12;
+  private boolean satisfiesPzs_ = false;
+
+  /**
+   *
+   *
+   * <pre>
+   * Output only. Reserved for future use.
+   * </pre>
+   *
+   * <code>optional bool satisfies_pzs = 12;</code>
+   *
+   * @return Whether the satisfiesPzs field is set.
+   */
+  @java.lang.Override
+  public boolean hasSatisfiesPzs() {
+    return ((bitField0_ & 0x00000001) != 0);
+  }
+
+  /**
+   *
+   *
+   * <pre>
+   * Output only. Reserved for future use.
+   * </pre>
+   *
+   * <code>optional bool satisfies_pzs = 12;</code>
+   *
+   * @return The satisfiesPzs.
+   */
+  @java.lang.Override
+  public boolean getSatisfiesPzs() {
+    return satisfiesPzs_;
+  }
+
+  public static final int SATISFIES_PZI_FIELD_NUMBER = 13;
+  private boolean satisfiesPzi_ = false;
+
+  /**
+   *
+   *
+   * <pre>
+   * Output only. Reserved for future use.
+   * </pre>
+   *
+   * <code>optional bool satisfies_pzi = 13;</code>
+   *
+   * @return Whether the satisfiesPzi field is set.
+   */
+  @java.lang.Override
+  public boolean hasSatisfiesPzi() {
+    return ((bitField0_ & 0x00000002) != 0);
+  }
+
+  /**
+   *
+   *
+   * <pre>
+   * Output only. Reserved for future use.
+   * </pre>
+   *
+   * <code>optional bool satisfies_pzi = 13;</code>
+   *
+   * @return The satisfiesPzi.
+   */
+  @java.lang.Override
+  public boolean getSatisfiesPzi() {
+    return satisfiesPzi_;
+  }
+
   private byte memoizedIsInitialized = -1;
 
   @java.lang.Override
@@ -3568,6 +3639,12 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
     }
     if (gateway_ != null) {
       output.writeMessage(11, getGateway());
+    }
+    if (((bitField0_ & 0x00000001) != 0)) {
+      output.writeBool(12, satisfiesPzs_);
+    }
+    if (((bitField0_ & 0x00000002) != 0)) {
+      output.writeBool(13, satisfiesPzi_);
     }
     getUnknownFields().writeTo(output);
   }
@@ -3628,6 +3705,12 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
     if (gateway_ != null) {
       size += com.google.protobuf.CodedOutputStream.computeMessageSize(11, getGateway());
     }
+    if (((bitField0_ & 0x00000001) != 0)) {
+      size += com.google.protobuf.CodedOutputStream.computeBoolSize(12, satisfiesPzs_);
+    }
+    if (((bitField0_ & 0x00000002) != 0)) {
+      size += com.google.protobuf.CodedOutputStream.computeBoolSize(13, satisfiesPzi_);
+    }
     size += getUnknownFields().getSerializedSize();
     memoizedSize = size;
     return size;
@@ -3666,6 +3749,14 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
     if (hasGateway() != other.hasGateway()) return false;
     if (hasGateway()) {
       if (!getGateway().equals(other.getGateway())) return false;
+    }
+    if (hasSatisfiesPzs() != other.hasSatisfiesPzs()) return false;
+    if (hasSatisfiesPzs()) {
+      if (getSatisfiesPzs() != other.getSatisfiesPzs()) return false;
+    }
+    if (hasSatisfiesPzi() != other.hasSatisfiesPzi()) return false;
+    if (hasSatisfiesPzi()) {
+      if (getSatisfiesPzi() != other.getSatisfiesPzi()) return false;
     }
     if (!getUnknownFields().equals(other.getUnknownFields())) return false;
     return true;
@@ -3711,6 +3802,14 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
     if (hasGateway()) {
       hash = (37 * hash) + GATEWAY_FIELD_NUMBER;
       hash = (53 * hash) + getGateway().hashCode();
+    }
+    if (hasSatisfiesPzs()) {
+      hash = (37 * hash) + SATISFIES_PZS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(getSatisfiesPzs());
+    }
+    if (hasSatisfiesPzi()) {
+      hash = (37 * hash) + SATISFIES_PZI_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(getSatisfiesPzi());
     }
     hash = (29 * hash) + getUnknownFields().hashCode();
     memoizedHashCode = hash;
@@ -3822,7 +3921,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
    * A BeyondCorp AppConnection resource represents a BeyondCorp protected
    * AppConnection to a remote application. It creates all the necessary GCP
    * components needed for creating a BeyondCorp protected AppConnection. Multiple
-   * connectors can be authorised for a single AppConnection.
+   * connectors can be authorized for a single AppConnection.
    * </pre>
    *
    * Protobuf type {@code google.events.cloud.beyondcorp.appconnections.v1.AppConnection}
@@ -3906,6 +4005,8 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
         gatewayBuilder_.dispose();
         gatewayBuilder_ = null;
       }
+      satisfiesPzs_ = false;
+      satisfiesPzi_ = false;
       return this;
     }
 
@@ -3989,6 +4090,16 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
       if (((from_bitField0_ & 0x00000400) != 0)) {
         result.gateway_ = gatewayBuilder_ == null ? gateway_ : gatewayBuilder_.build();
       }
+      int to_bitField0_ = 0;
+      if (((from_bitField0_ & 0x00000800) != 0)) {
+        result.satisfiesPzs_ = satisfiesPzs_;
+        to_bitField0_ |= 0x00000001;
+      }
+      if (((from_bitField0_ & 0x00001000) != 0)) {
+        result.satisfiesPzi_ = satisfiesPzi_;
+        to_bitField0_ |= 0x00000002;
+      }
+      result.bitField0_ |= to_bitField0_;
     }
 
     @java.lang.Override
@@ -4084,6 +4195,12 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
       }
       if (other.hasGateway()) {
         mergeGateway(other.getGateway());
+      }
+      if (other.hasSatisfiesPzs()) {
+        setSatisfiesPzs(other.getSatisfiesPzs());
+      }
+      if (other.hasSatisfiesPzi()) {
+        setSatisfiesPzi(other.getSatisfiesPzi());
       }
       this.mergeUnknownFields(other.getUnknownFields());
       onChanged();
@@ -4185,6 +4302,18 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
                 bitField0_ |= 0x00000400;
                 break;
               } // case 90
+            case 96:
+              {
+                satisfiesPzs_ = input.readBool();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 96
+            case 104:
+              {
+                satisfiesPzi_ = input.readBool();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 104
             default:
               {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
@@ -5464,7 +5593,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
      *
      * <pre>
      * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-     * authorised to be associated with this AppConnection.
+     * authorized to be associated with this AppConnection.
      * </pre>
      *
      * <code>repeated string connectors = 9;</code>
@@ -5480,7 +5609,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
      *
      * <pre>
      * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-     * authorised to be associated with this AppConnection.
+     * authorized to be associated with this AppConnection.
      * </pre>
      *
      * <code>repeated string connectors = 9;</code>
@@ -5496,7 +5625,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
      *
      * <pre>
      * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-     * authorised to be associated with this AppConnection.
+     * authorized to be associated with this AppConnection.
      * </pre>
      *
      * <code>repeated string connectors = 9;</code>
@@ -5513,7 +5642,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
      *
      * <pre>
      * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-     * authorised to be associated with this AppConnection.
+     * authorized to be associated with this AppConnection.
      * </pre>
      *
      * <code>repeated string connectors = 9;</code>
@@ -5530,7 +5659,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
      *
      * <pre>
      * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-     * authorised to be associated with this AppConnection.
+     * authorized to be associated with this AppConnection.
      * </pre>
      *
      * <code>repeated string connectors = 9;</code>
@@ -5554,7 +5683,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
      *
      * <pre>
      * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-     * authorised to be associated with this AppConnection.
+     * authorized to be associated with this AppConnection.
      * </pre>
      *
      * <code>repeated string connectors = 9;</code>
@@ -5577,7 +5706,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
      *
      * <pre>
      * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-     * authorised to be associated with this AppConnection.
+     * authorized to be associated with this AppConnection.
      * </pre>
      *
      * <code>repeated string connectors = 9;</code>
@@ -5597,7 +5726,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
      *
      * <pre>
      * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-     * authorised to be associated with this AppConnection.
+     * authorized to be associated with this AppConnection.
      * </pre>
      *
      * <code>repeated string connectors = 9;</code>
@@ -5616,7 +5745,7 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
      *
      * <pre>
      * Optional. List of [google.cloud.beyondcorp.v1main.Connector.name] that are
-     * authorised to be associated with this AppConnection.
+     * authorized to be associated with this AppConnection.
      * </pre>
      *
      * <code>repeated string connectors = 9;</code>
@@ -5948,6 +6077,150 @@ public final class AppConnection extends com.google.protobuf.GeneratedMessageV3
         gateway_ = null;
       }
       return gatewayBuilder_;
+    }
+
+    private boolean satisfiesPzs_;
+
+    /**
+     *
+     *
+     * <pre>
+     * Output only. Reserved for future use.
+     * </pre>
+     *
+     * <code>optional bool satisfies_pzs = 12;</code>
+     *
+     * @return Whether the satisfiesPzs field is set.
+     */
+    @java.lang.Override
+    public boolean hasSatisfiesPzs() {
+      return ((bitField0_ & 0x00000800) != 0);
+    }
+
+    /**
+     *
+     *
+     * <pre>
+     * Output only. Reserved for future use.
+     * </pre>
+     *
+     * <code>optional bool satisfies_pzs = 12;</code>
+     *
+     * @return The satisfiesPzs.
+     */
+    @java.lang.Override
+    public boolean getSatisfiesPzs() {
+      return satisfiesPzs_;
+    }
+
+    /**
+     *
+     *
+     * <pre>
+     * Output only. Reserved for future use.
+     * </pre>
+     *
+     * <code>optional bool satisfies_pzs = 12;</code>
+     *
+     * @param value The satisfiesPzs to set.
+     * @return This builder for chaining.
+     */
+    public Builder setSatisfiesPzs(boolean value) {
+
+      satisfiesPzs_ = value;
+      bitField0_ |= 0x00000800;
+      onChanged();
+      return this;
+    }
+
+    /**
+     *
+     *
+     * <pre>
+     * Output only. Reserved for future use.
+     * </pre>
+     *
+     * <code>optional bool satisfies_pzs = 12;</code>
+     *
+     * @return This builder for chaining.
+     */
+    public Builder clearSatisfiesPzs() {
+      bitField0_ = (bitField0_ & ~0x00000800);
+      satisfiesPzs_ = false;
+      onChanged();
+      return this;
+    }
+
+    private boolean satisfiesPzi_;
+
+    /**
+     *
+     *
+     * <pre>
+     * Output only. Reserved for future use.
+     * </pre>
+     *
+     * <code>optional bool satisfies_pzi = 13;</code>
+     *
+     * @return Whether the satisfiesPzi field is set.
+     */
+    @java.lang.Override
+    public boolean hasSatisfiesPzi() {
+      return ((bitField0_ & 0x00001000) != 0);
+    }
+
+    /**
+     *
+     *
+     * <pre>
+     * Output only. Reserved for future use.
+     * </pre>
+     *
+     * <code>optional bool satisfies_pzi = 13;</code>
+     *
+     * @return The satisfiesPzi.
+     */
+    @java.lang.Override
+    public boolean getSatisfiesPzi() {
+      return satisfiesPzi_;
+    }
+
+    /**
+     *
+     *
+     * <pre>
+     * Output only. Reserved for future use.
+     * </pre>
+     *
+     * <code>optional bool satisfies_pzi = 13;</code>
+     *
+     * @param value The satisfiesPzi to set.
+     * @return This builder for chaining.
+     */
+    public Builder setSatisfiesPzi(boolean value) {
+
+      satisfiesPzi_ = value;
+      bitField0_ |= 0x00001000;
+      onChanged();
+      return this;
+    }
+
+    /**
+     *
+     *
+     * <pre>
+     * Output only. Reserved for future use.
+     * </pre>
+     *
+     * <code>optional bool satisfies_pzi = 13;</code>
+     *
+     * @return This builder for chaining.
+     */
+    public Builder clearSatisfiesPzi() {
+      bitField0_ = (bitField0_ & ~0x00001000);
+      satisfiesPzi_ = false;
+      onChanged();
+      return this;
     }
 
     @java.lang.Override
