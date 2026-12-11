@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.18.0](https://github.com/googleapis/google-cloudevents-java/compare/v0.17.1...v0.18.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* Remove BeyondCorp ClientConnectorServices and ClientGateways event types ([#279](https://github.com/googleapis/google-cloudevents-java/issues/279))
+
+### Features
+
+* Add event types for Dataproc, Gemini Cloud Assist, Firebase Auth v2, Firebase Data Connect, and updated Eventarc resources ([#279](https://github.com/googleapis/google-cloudevents-java/issues/279)) ([b0a3f7f](https://github.com/googleapis/google-cloudevents-java/commit/b0a3f7f45afcba81a21c08dcaea17629e5a6974c))
+* Remove BeyondCorp ClientConnectorServices and ClientGateways event types ([#279](https://github.com/googleapis/google-cloudevents-java/issues/279)) ([b0a3f7f](https://github.com/googleapis/google-cloudevents-java/commit/b0a3f7f45afcba81a21c08dcaea17629e5a6974c))
+
 ## [0.17.1](https://github.com/googleapis/google-cloudevents-java/compare/v0.17.0...v0.17.1) (2025-07-07)
 
 
