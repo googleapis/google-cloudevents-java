@@ -21,13 +21,15 @@ Java 11 or above is required.
 
 If you are using Maven, add this to your `pom.xml` file:
 
+<!-- {x-version-update-start:google-cloudevent-types:released} -->
 ```xml
 <dependency>
   <groupId>com.google.cloud</groupId>
   <artifactId>google-cloudevent-types</artifactId>
-  <version>0.8.1</version>
+  <version>0.18.0</version>
 </dependency>
 ```
+<!-- {x-version-update-end} -->
 
 ## Usage
 
@@ -61,13 +63,13 @@ public class HelloProto implements CloudEventsFunction {
       String json = new String(event.getData().toBytes(), StandardCharsets.UTF_8);
       // Convert data to LogEntryData object
       LogEntryData.Builder builder = LogEntryData.newBuilder();
-      LogEntryData data = builder.build();
 
       // If you do not ignore unknown fields, then JsonFormat.Parser returns an
       // error when encountering a new or unknown field. Note that you might lose
       // some event data in the unmarshaling process by ignoring unknown fields.
       JsonFormat.Parser parser = JsonFormat.parser().ignoringUnknownFields();
       parser.merge(json, builder);
+      LogEntryData data = builder.build();
 
       // Extract specific data from LogEntryData object
       LOGGER.info("### CloudEvent Data ###");
