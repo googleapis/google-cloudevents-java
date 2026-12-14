@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.18.1](https://github.com/googleapis/google-cloudevents-java/compare/v0.18.0...v0.18.1) (2026-12-14)
+
+
+### Documentation
+
+* Fix README usage snippet and update Maven version to 0.18.0 ([#432](https://github.com/googleapis/google-cloudevents-java/issues/432)) ([cee4e5a](https://github.com/googleapis/google-cloudevents-java/commit/cee4e5a340db97841bdbccb447771f472d95e5d8))
+
 ## [0.18.0](https://github.com/googleapis/google-cloudevents-java/compare/v0.17.1...v0.18.0) (2026-12-11)
 
 
